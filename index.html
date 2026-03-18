@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>2048</h1>
+        <div class="score-container">
+            <div class="score-box">
+                <div class="score-title">分数</div>
+                <div class="score" id="score">0</div>
+            </div>
+            <div class="score-box">
+                <div class="score-title">最高分</div>
+                <div class="score" id="best-score">0</div>
+            </div>
+        </div>
+        <div class="game-container">
+            <div class="game-grid" id="game-grid"></div>
+        </div>
+        <div class="game-controls">
+            <button id="new-game">新游戏</button>
+            <div class="game-instructions">
+                <p>使用方向键移动方块</p>
+                <p>相同数字的方块会合并</p>
+                <p>尝试得到2048方块!</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
